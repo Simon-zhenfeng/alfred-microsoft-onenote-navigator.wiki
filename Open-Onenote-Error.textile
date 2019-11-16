@@ -1,0 +1,23 @@
+Hi Kevin,
+
+Thanks for you wonderful workflow in onenote.
+
+But I got this error message when I want to open a one note sections/note/pages.
+The error message as: 
+13:35:38 workflow.py:2098 DEBUG    ---------- finished in 0.039s ----------
+[13:35:43.724] ERROR: OneNote Navigator[Script Filter] Code 1: .
+13:35:43 workflow.py:2056 DEBUG    ---------- OneNote Navigator (1.2.2) ----------
+13:35:43 workflow.py:2270 DEBUG    update_data: None
+13:35:43 workflow.py:2075 ERROR    'ascii' codec can't decode byte 0xe6 in position 49: ordinal not in range(128)
+Traceback (most recent call last):
+  File "/Users/mymacname/Library/Application Support/Alfred/Alfred.alfredpreferences/workflows/user.workflow.xxxxxxxxxxxxx/workflow/workflow.py", line 2068, in run
+    func(self)
+  File "getNotebooks.py", line 197, in main
+    theURL += ".one"
+UnicodeDecodeError: 'ascii' codec can't decode byte 0xe6 in position 49: ordinal not in range(128)
+13:35:43 workflow.py:2077 INFO     for assistance, see: https://github.com/kevin-funderburg/alfred-microsoft-onenote-navigator
+13:35:43 workflow.py:2098 DEBUG    ---------- finished in 0.030s ----------
+
+My PC Language is: Chinese
+
+Thanks for your help.
